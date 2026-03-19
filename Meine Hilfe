@@ -1,0 +1,32 @@
+// Hilfsfunktion für RGB-Werte im Bereich 0-255
+function rgb(r, g, b) = [r/255, g/255, b/255];
+
+// Farbvariable mit der Hilfsfunktion definieren
+Farbe = rgb(255, 255, 255);  // Dunkelblau
+//Font = "Bookman Old Style:style=Italic";
+Font = "Copperplate Gothic Bold:style=Regular";
+
+// Verschiebungsvektor: [x, y, z]
+color(Farbe) 
+translate([0, -1.2, -2])
+linear_extrude(4)
+text("MEINE HILFE", size=25, font=Font, halign = "center", valign="center");
+
+// Verschiebungsvektor: [x, y, z]
+color(Farbe) 
+translate([1, -24, -2])
+linear_extrude(4)
+text("KOMMT VOM HERRN", size=25, font=Font, halign = "center", valign="center");
+
+
+
+// Variablen für die Maße des Quaders
+length = 387;  // Länge des Quaders
+width = 5;   // Breite des Quaders
+height = 8;  // Höhe des Quaders
+
+color(Farbe)
+// Verschiebungsvektor: [x, y, z]
+translate([-192, -40, -2])
+// Quader erstellen
+cube([length, width, height]); // "center = true" zentriert den Quader
